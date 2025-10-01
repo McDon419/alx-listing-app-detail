@@ -1,25 +1,22 @@
-// interfaces/index.ts
+export interface Address {
+  city: string;
+  country: string;
+}
 
-export interface UserProps {
-  id: number
-  name: string
-  username: string
-  email: string
-  address: {
-    street: string
-    suite: string
-    city: string
-    zipcode: string
-    geo: {
-      lat: string
-      lng: string
-    }
-  }
-  phone: string
-  website: string
-  company: {
-    name: string
-    catchPhrase: string
-    bs: string
-  }
+export interface Review {
+  name: string;
+  avatar: string;
+  rating: number;
+  comment: string;
+}
+
+export interface PropertyProps {
+  name: string;
+  description: string;
+  image: string;
+  rating: number;
+  address: Address;
+  category: string[];
+  price: number;
+  reviews: Review[];
 }
